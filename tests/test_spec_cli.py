@@ -267,7 +267,7 @@ class TestMarkdownDocParserParity(unittest.TestCase):
         self.assertIn("DEV-057", story_ids)
         self.assertIn("DEV-058", story_ids)
         self.assertIn("DEV-059", story_ids)
-        self.assertEqual(len(story_ids), 42)
+        self.assertEqual(len(story_ids), 44)
 
 
 if __name__ == "__main__":
