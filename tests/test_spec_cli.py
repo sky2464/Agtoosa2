@@ -236,7 +236,7 @@ class TestSpecCLI(unittest.TestCase):
 
 class TestMarkdownDocParserParity(unittest.TestCase):
     def test_parse_real_repository_specs(self):
-        """Ensure all 34 specification files in docs/specs/ are parsed into stories."""
+        """Ensure all 44 specification files in docs/specs/ are parsed into stories."""
         repo_root = Path(__file__).resolve().parent.parent
         specs_dir = repo_root / "docs" / "specs"
         if not specs_dir.exists():
@@ -244,7 +244,7 @@ class TestMarkdownDocParserParity(unittest.TestCase):
 
         parser = MarkdownDocParser()
         spec_files = list(specs_dir.glob("*.md"))
-        self.assertEqual(len(spec_files), 42)
+        self.assertEqual(len(spec_files), 44)
 
         story_ids = set()
         for p in spec_files:
